@@ -8,6 +8,8 @@
 
 対象リポジトリの `Security` タブ → `Report a vulnerability` から報告できます。
 
+この機能は公開リポジトリでしか使えないため、`Report a vulnerability` が表示されない場合は、[お問い合わせフォーム](https://saka2931.jp/contact) から、公開の場に書かずにご連絡ください。
+
 ## サポート対象
 
 各リポジトリの最新版（`main` ブランチ）のみをサポート対象とします。
