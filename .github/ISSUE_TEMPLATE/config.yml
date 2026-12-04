@@ -1,1 +1,2 @@
-blank_issues_enabled: true
+# 白紙の Issue は出さない(「その他」のテンプレートが、その代わり)
+blank_issues_enabled: false
